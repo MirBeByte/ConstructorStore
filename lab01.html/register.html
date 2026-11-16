@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Регистрация покупателя ConstructorStore.">
+    <title>Регистрация — ConstructorStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+
+    <header class="site-header">
+        <a href="index.html" class="site-header__logo"
+           aria-label="ConstructorStore — главная">
+            ConstructorStore
+        </a>
+
+        <nav class="site-nav" aria-label="Основное меню">
+            <ul class="site-nav__list">
+                <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="cart.html">Корзина</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="about.html">О магазине</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="faq.html">Вопросы и ответы</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="login.html">Вход</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="register.html" aria-current="page">Регистрация</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="profile.html">Личный кабинет</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="auth-page">
+        <section class="auth-panel auth-panel--wide"
+                 aria-labelledby="register-title">
+            <h1 id="register-title">Регистрация</h1>
+            <p class="auth-panel__description">
+                Создайте учётную запись покупателя.
+            </p>
+
+            <form class="auth-form" action="#" method="post">
+                <fieldset>
+                    <legend>Личные данные</legend>
+
+                    <div class="auth-form__field">
+                        <label for="full-name">ФИО</label>
+                        <input type="text" id="full-name" name="full_name"
+                               minlength="5" maxlength="100"
+                               autocomplete="name" required>
+                    </div>
+
+                    <div class="auth-form__field">
+                        <label for="email">Электронная почта</label>
+                        <input type="email" id="email" name="email"
+                               autocomplete="email" required>
+                    </div>
+
+                    <div class="auth-form__field">
+                        <label for="phone">Номер телефона</label>
+                        <input type="tel" id="phone" name="phone"
+                               placeholder="+79991234567"
+                               pattern="\+7[0-9]{10}"
+                               title="Введите телефон в формате +79991234567"
+                               autocomplete="tel" required>
+                    </div>
+
+                    <div class="auth-form__field">
+                        <label for="birth-date">Дата рождения</label>
+                        <input type="date" id="birth-date" name="birth_date"
+                               min="1900-01-01" max="2026-11-09" required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Данные для входа</legend>
+
+                    <div class="auth-form__field">
+                        <label for="password">Пароль</label>
+                        <input type="password" id="password" name="password"
+                               minlength="8" maxlength="64"
+                               autocomplete="new-password" required>
+                    </div>
+
+                    <div class="auth-form__field">
+                        <label for="confirm-password">Повторите пароль</label>
+                        <input type="password" id="confirm-password"
+                               name="confirm_password"
+                               minlength="8" maxlength="64"
+                               autocomplete="new-password" required>
+                    </div>
+                </fieldset>
+
+                <label class="auth-form__checkbox">
+                    <input type="checkbox" name="agreement"
+                           value="yes" required>
+                    Согласен с условиями регистрации и обработкой
+                    персональных данных
+                </label>
+
+                <div class="auth-form__actions">
+                    <button class="auth-form__submit" type="submit">
+                        Зарегистрироваться
+                    </button>
+                    <button type="reset">Очистить</button>
+                </div>
+            </form>
+
+            <p class="auth-panel__footer">
+                Уже есть аккаунт?
+                <a href="login.html">Войти</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>ConstructorStore — магазин конструкторов.</p>
+        <p>© 2026 ConstructorStore. Все права защищены.</p>
+        <p>Организация: ConstructorStore.</p>
+        <p><a href="about.html">Контактная информация</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Спортивный автомобиль — конструктор из 850 деталей в ConstructorStore.">
+    <title>Спортивный автомобиль — ConstructorStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">
+        Перейти к содержимому
+    </a>
+
+    <header class="site-header">
+        <a href="index.html"
+           class="site-header__logo"
+           aria-label="ConstructorStore — главная">
+            ConstructorStore
+        </a>
+
+        <nav class="site-nav" aria-label="Основное меню">
+            <ul class="site-nav__list">
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="index.html">Главная</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="catalog.html"
+                       aria-current="location">Каталог</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="cart.html">Корзина</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="about.html">О магазине</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="faq.html">Вопросы и ответы</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="login.html">Вход</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="register.html">Регистрация</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="profile.html">Личный кабинет</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+            <ol>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li aria-current="page">Спортивный автомобиль</li>
+            </ol>
+        </nav>
+
+        <article class="product-detail">
+            <h1>Спортивный автомобиль</h1>
+            <p class="product-detail__article">Артикул: CS-CAR-001</p>
+
+            <div class="product-detail__layout">
+
+                <div class="product-detail__visual">
+                    <img src="images/products/car.jpg"
+                         alt="Конструктор спортивного автомобиля"
+                         width="600"
+                         height="450">
+                </div>
+
+                <div class="product-detail__info">
+                    <h2>Описание конструктора</h2>
+
+                    <p>
+                        Детализированная модель спортивного автомобиля
+                        с подвижными колёсами, открывающимися дверями
+                        и проработанным салоном.
+                    </p>
+
+                    <p>
+                        Подходит для любителей техники и сборки
+                        сложных моделей.
+                    </p>
+
+                    <h2>Характеристики</h2>
+
+                    <table>
+                        <caption>Основные параметры набора</caption>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Категория</th>
+                                <td>Автомобили</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Количество деталей</th>
+                                <td>850</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Возраст</th>
+                                <td>12+</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Материал</th>
+                                <td>ABS-пластик</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Наличие</th>
+                                <td>В наличии</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <p class="product-detail__price">3 990 ₽</p>
+
+                    <a class="product-detail__order-link"
+                       href="#order-form">
+                        Перейти к оформлению заказа
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <section id="order-form" class="order-section"
+                 aria-labelledby="order-title">
+            <h2 id="order-title">Оформление заказа</h2>
+
+            <p>
+                Заполните контактные данные и выберите
+                удобный способ получения товара.
+            </p>
+
+            <form class="order-form" action="#" method="post">
+                <input type="hidden" name="product_id"
+                       value="CS-CAR-001">
+
+                <fieldset>
+                    <legend>Контактные данные</legend>
+
+                    <p>
+                        <label for="customer-name">Имя покупателя</label>
+                        <input type="text"
+                               id="customer-name"
+                               name="customer_name"
+                               minlength="2"
+                               maxlength="60"
+                               autocomplete="name"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="customer-email">Электронная почта</label>
+                        <input type="email"
+                               id="customer-email"
+                               name="customer_email"
+                               autocomplete="email"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="customer-phone">Номер телефона</label>
+                        <input type="tel"
+                               id="customer-phone"
+                               name="customer_phone"
+                               placeholder="+79991234567"
+                               pattern="\+7[0-9]{10}"
+                               title="Формат: +79991234567"
+                               autocomplete="tel"
+                               required>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Детали заказа</legend>
+
+                    <p>
+                        <label for="quantity">Количество наборов</label>
+                        <input type="number"
+                               id="quantity"
+                               name="quantity"
+                               min="1"
+                               max="10"
+                               value="1"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="delivery">Способ доставки</label>
+                        <select id="delivery" name="delivery" required>
+                            <option value="">Выберите способ</option>
+                            <option value="courier">Курьер</option>
+                            <option value="pickup">Самовывоз</option>
+                            <option value="post">Почта России</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="address">Адрес доставки</label>
+                        <textarea id="address"
+                                  name="address"
+                                  rows="3"
+                                  minlength="10"
+                                  maxlength="300"
+                                  placeholder="Город, улица, дом, квартира"></textarea>
+                    </p>
+
+                    <p>
+                        <label for="payment">Способ оплаты</label>
+                        <select id="payment" name="payment" required>
+                            <option value="">Выберите способ</option>
+                            <option value="card">Банковская карта</option>
+                            <option value="cash">Наличными при получении</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="comment">Комментарий</label>
+                        <textarea id="comment"
+                                  name="comment"
+                                  rows="3"
+                                  maxlength="500"></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <label>
+                        <input type="checkbox"
+                               name="agreement"
+                               value="yes"
+                               required>
+                        Согласен на обработку персональных данных
+                    </label>
+                </p>
+
+                <div class="order-form__actions">
+                    <button type="submit">Оформить заказ</button>
+                    <button type="reset">Очистить форму</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>ConstructorStore — магазин конструкторов.</p>
+        <p>© 2026 ConstructorStore. Все права защищены.</p>
+        <p>Организация: ConstructorStore.</p>
+        <p><a href="about.html">Контактная информация</a></p>
+    </footer>
+</body>
+</html>

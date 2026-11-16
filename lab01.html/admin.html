@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Демонстрационная панель администратора ConstructorStore.">
+    <title>Панель администратора — ConstructorStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+
+    <header class="site-header">
+        <a href="index.html" class="site-header__logo"
+           aria-label="ConstructorStore — главная">ConstructorStore</a>
+
+        <nav class="site-nav" aria-label="Основное меню">
+            <ul class="site-nav__list">
+                <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="cart.html">Корзина</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="about.html">О магазине</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="faq.html">Вопросы и ответы</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="login.html">Вход</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="register.html">Регистрация</a></li>
+                <li class="site-nav__item"><a class="site-nav__link" href="profile.html">Личный кабинет</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="admin-intro">
+            <h1>Панель администратора</h1>
+            <p>Демонстрационная система управления товарами магазина.</p>
+        </section>
+
+        <section class="admin-statistics" aria-labelledby="stats-title">
+            <h2 id="stats-title">Статистика магазина</h2>
+
+            <div class="admin-statistics__grid">
+                <article>
+                    <h3>Товары</h3>
+                    <p class="admin-statistics__value">6</p>
+                </article>
+
+                <article>
+                    <h3>Покупатели</h3>
+                    <p class="admin-statistics__value">128</p>
+                </article>
+
+                <article>
+                    <h3>Заказы за месяц</h3>
+                    <p class="admin-statistics__value">42</p>
+                </article>
+
+                <article>
+                    <h3>В обработке</h3>
+                    <p class="admin-statistics__value">7</p>
+                </article>
+            </div>
+
+            <p class="account-note">
+                Статистические данные являются демонстрационными.
+            </p>
+        </section>
+
+        <section class="admin-products" aria-labelledby="admin-products-title">
+            <h2 id="admin-products-title">Управление товарами</h2>
+
+            <div class="account-table-wrap">
+                <table>
+                    <caption>Товары магазина ConstructorStore</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Артикул</th>
+                            <th scope="col">Название</th>
+                            <th scope="col">Цена</th>
+                            <th scope="col">Наличие</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">CS-CAR-001</th>
+                            <td>Спортивный автомобиль</td>
+                            <td>3 990 ₽</td>
+                            <td>В наличии</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">CS-ARC-002</th>
+                            <td>Средневековый замок</td>
+                            <td>5 490 ₽</td>
+                            <td>В наличии</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">CS-SPC-003</th>
+                            <td>Космическая станция</td>
+                            <td>4 790 ₽</td>
+                            <td>В наличии</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">CS-TEC-004</th>
+                            <td>Городской поезд</td>
+                            <td>2 990 ₽</td>
+                            <td>В наличии</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">CS-ARC-005</th>
+                            <td>Небоскрёб</td>
+                            <td>6 990 ₽</td>
+                            <td>Под заказ</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">CS-SPC-006</th>
+                            <td>Исследовательский марсоход</td>
+                            <td>4 290 ₽</td>
+                            <td>В наличии</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="admin-add" aria-labelledby="add-title">
+            <h2 id="add-title">Добавление товара</h2>
+
+            <form action="#" method="post"
+                  enctype="multipart/form-data">
+
+                <p>
+                    <label for="product-name">Название конструктора</label>
+                    <input type="text" id="product-name"
+                           name="product_name"
+                           minlength="3" maxlength="100" required>
+                </p>
+
+                <p>
+                    <label for="category">Категория</label>
+                    <select id="category" name="category" required>
+                        <option value="">Выберите категорию</option>
+                        <option value="cars">Автомобили</option>
+                        <option value="architecture">Архитектура</option>
+                        <option value="space">Космос</option>
+                        <option value="technology">Техника</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="price">Цена, ₽</label>
+                    <input type="number" id="price" name="price"
+                           min="100" max="100000" step="10" required>
+                </p>
+
+                <p>
+                    <label for="pieces">Количество деталей</label>
+                    <input type="number" id="pieces" name="pieces"
+                           min="1" max="10000" required>
+                </p>
+
+                <p>
+                    <label for="description">Описание</label>
+                    <textarea id="description" name="description"
+                              rows="4" minlength="20"
+                              maxlength="1000" required></textarea>
+                </p>
+
+                <p>
+                    <label for="product-image">Фотография товара</label>
+                    <input type="file" id="product-image"
+                           name="product_image" accept="image/*">
+                </p>
+
+                <div class="admin-add__actions">
+                    <button type="submit">Добавить товар</button>
+                    <button type="reset">Очистить форму</button>
+                </div>
+            </form>
+        </section>
+
+        <aside class="account-links">
+            <h2>Навигация администратора</h2>
+            <ul>
+                <li><a href="catalog.html">Посмотреть каталог</a></li>
+                <li><a href="index.html">Вернуться на главную</a></li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <p>ConstructorStore — магазин конструкторов.</p>
+        <p>© 2026 ConstructorStore. Все права защищены.</p>
+        <p>Организация: ConstructorStore.</p>
+        <p><a href="about.html">Контактная информация</a></p>
+    </footer>
+</body>
+</html>
