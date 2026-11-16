@@ -9,15 +9,25 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    
+    <!-- Ссылка для быстрого перехода к основному содержимому -->
+
     <a class="skip-link" href="#main-content">
         Перейти к содержимому
     </a>
+    
+    <!-- Шапка сайта: логотип и меню -->
 
     <header class="site-header">
+
+        <!-- Кнопка возврата на главную в виде названия -->
+
         <a href="index.html" class="site-header__logo"
            aria-label="ConstructorStore — главная">
             ConstructorStore
         </a>
+
+        <!--Навигация-->
 
         <nav class="site-nav" aria-label="Основное меню">
             <ul class="site-nav__list">
@@ -31,11 +41,13 @@
                     <a class="site-nav__link" href="cart.html">Корзина</a>
                 </li>
                 <li class="site-nav__item">
-                    <a class="site-nav__link" href="about.html">О магазине</a>
+                    <a class="site-nav__link" href="about.html"
+                       aria-current="page">О магазине</a>
                 </li>
                 <li class="site-nav__item">
-                    <a class="site-nav__link" href="faq.html"
-                       aria-current="page">Вопросы и ответы</a>
+                    <a class="site-nav__link" href="faq.html">
+                        Вопросы и ответы
+                    </a>
                 </li>
                 <li class="site-nav__item">
                     <a class="site-nav__link" href="login.html">Вход</a>
@@ -53,6 +65,8 @@
             </ul>
         </nav>
     </header>
+
+    <!-- Содержимое -->
 
     <main id="main-content">
         <section class="faq-intro">
