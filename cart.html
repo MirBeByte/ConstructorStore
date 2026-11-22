@@ -1,0 +1,261 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Корзина покупок магазина ConstructorStore.">
+    <title>Корзина — ConstructorStore</title>
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Ссылка для быстрого перехода к основному содержимому -->
+
+    <a class="skip-link" href="#main-content">
+        Перейти к содержимому
+    </a>
+    
+    <!-- Шапка сайта: логотип и меню -->
+
+    <header class="site-header">
+        
+        <!-- Переключатель темы -->
+        <button type="button"
+                class="theme-switch"
+                aria-label="Переключить тему"
+                title="Переключить тему">
+
+            <!-- Луна — показывается в светлой теме -->
+            <svg class="theme-switch__icon--moon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+
+                <path d="M20.9 13A9 9 0 0 1 11 3.1
+                        9 9 0 1 0 20.9 13Z"/>
+            </svg>
+
+            <!-- Солнце — показывается в тёмной теме -->
+            <svg class="theme-switch__icon--sun"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+
+                <circle cx="12" cy="12" r="4"/>
+
+                <path d="M12 2v2 M12 20v2
+                        M4.93 4.93l1.42 1.42
+                        M17.65 17.65l1.42 1.42
+                        M2 12h2 M20 12h2
+                        M4.93 19.07l1.42-1.42
+                        M17.65 6.35l1.42-1.42"/>
+            </svg>
+
+        </button>
+
+        <a href="index.html"
+           class="site-header__logo"
+           aria-label="ConstructorStore — главная">
+            ConstructorStore
+        </a>
+
+        <!-- Переключатель мобильного меню -->
+        <input
+            type="checkbox"
+            id="mobile-menu"
+            class="site-header__menu-toggle">
+
+        <label for="mobile-menu"
+            class="site-header__menu-button">
+            <span class="site-header__menu-icon"></span>
+            <span>Меню</span>
+        </label>
+
+        <!-- Кнопка возврата на главную в виде названия -->
+
+        <nav class="site-nav" aria-label="Основное меню">
+            <ul class="site-nav__list">
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="index.html">Главная</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="catalog.html">Каталог</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="cart.html" aria-current="page">Корзина</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="about.html">О магазине</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="faq.html">Вопросы и ответы</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="login.html">Вход</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="register.html">Регистрация</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="profile.html">Личный кабинет</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Содержимое -->
+     
+    <main id="main-content">
+        <!-- Информационное уведомление -->
+        <aside class="cart-notice" role="status">
+            <strong>Информация о заказе</strong>
+            <p>
+                Корзина работает в демонстрационном режиме.
+                Оформление реального заказа пока недоступно.
+            </p>
+        </aside>
+
+        <section class="cart-intro">
+            <h1>Корзина покупок</h1>
+            <p>
+                Проверьте выбранные конструкторы
+                перед оформлением заказа.
+            </p>
+        </section>
+
+        <div class="cart-layout">
+            <section class="cart-items"
+                     aria-labelledby="cart-title">
+                <h2 id="cart-title">Выбранные товары</h2>
+
+                <div class="cart-items__table-wrap">
+                    <table>
+                        <caption>Содержимое корзины</caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Товар</th>
+                                <th scope="col">Цена</th>
+                                <th scope="col">Кол-во</th>
+                                <th scope="col">Сумма</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="cart-product">
+                                        <img
+                                            src="images/products/car.jpg"
+                                            alt="Спортивный автомобиль"
+                                            width="90"
+                                            height="70">
+                                        <a href="product.html">
+                                            Спортивный автомобиль
+                                        </a>
+                                    </div>
+                                </td>
+                                <td>3 990 ₽</td>
+                                <td>1</td>
+                                <td>3 990 ₽</td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="cart-product">
+                                        <img
+                                            src="images/products/space-station.jpg"
+                                            alt="Космическая станция"
+                                            width="90"
+                                            height="70">
+                                        <span>Космическая станция</span>
+                                    </div>
+                                </td>
+                                <td>4 790 ₽</td>
+                                <td>2</td>
+                                <td>9 580 ₽</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="cart-items__note">
+                    Корзина содержит демонстрационные данные.
+                    Изменение количества и удаление товаров
+                    пока не реализованы.
+                </p>
+
+                <a class="cart-items__back"
+                   href="catalog.html">
+                    Продолжить покупки
+                </a>
+            </section>
+
+            <aside class="cart-summary"
+                   aria-labelledby="summary-title">
+                <h2 id="summary-title">Ваш заказ</h2>
+
+                <dl class="cart-summary__details">
+                    <div>
+                        <dt>Позиций</dt>
+                        <dd>2</dd>
+                    </div>
+
+                    <div>
+                        <dt>Всего наборов</dt>
+                        <dd>3</dd>
+                    </div>
+
+                    <div>
+                        <dt>Стоимость товаров</dt>
+                        <dd>13 570 ₽</dd>
+                    </div>
+
+                    <div>
+                        <dt>Доставка</dt>
+                        <dd>Не рассчитана</dd>
+                    </div>
+                </dl>
+
+                <div class="cart-summary__total">
+                    <span>Итого за товары</span>
+                    <strong>13 570 ₽</strong>
+                </div>
+
+                <a class="cart-summary__button"
+                   href="product.html#order-form">
+                    Перейти к оформлению
+                </a>
+
+                <p class="cart-summary__note">
+                    В учебной версии кнопка открывает
+                    демонстрационную форму заказа
+                    спортивного автомобиля.
+                </p>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>ConstructorStore — магазин конструкторов.</p>
+        <p>© 2026 ConstructorStore. Все права защищены.</p>
+        <p>Организация: ConstructorStore.</p>
+        <p>
+            <a href="about.html">
+                Контактная информация
+            </a>
+        </p>
+    </footer>
+</body>
+</html>

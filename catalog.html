@@ -1,0 +1,356 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Каталог конструкторов ConstructorStore. Автомобили, архитектура, космос и техника.">
+    <title>Каталог — ConstructorStore</title>
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <!-- Ссылка для быстрого перехода к основному содержимому -->
+
+    <a class="skip-link" href="#main-content">
+        Перейти к содержимому
+    </a>
+    
+    <!-- Шапка сайта: логотип и меню -->
+
+    <header class="site-header">
+
+        <!-- Переключатель темы -->
+        <button type="button"
+                class="theme-switch"
+                aria-label="Переключить тему"
+                title="Переключить тему">
+
+            <!-- Луна — показывается в светлой теме -->
+            <svg class="theme-switch__icon--moon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+
+                <path d="M20.9 13A9 9 0 0 1 11 3.1
+                        9 9 0 1 0 20.9 13Z"/>
+            </svg>
+
+            <!-- Солнце — показывается в тёмной теме -->
+            <svg class="theme-switch__icon--sun"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+
+                <circle cx="12" cy="12" r="4"/>
+
+                <path d="M12 2v2 M12 20v2
+                        M4.93 4.93l1.42 1.42
+                        M17.65 17.65l1.42 1.42
+                        M2 12h2 M20 12h2
+                        M4.93 19.07l1.42-1.42
+                        M17.65 6.35l1.42-1.42"/>
+            </svg>
+
+        </button>
+
+        <!-- Кнопка возврата на главную в виде названия -->
+
+        <a href="index.html"
+           class="site-header__logo"
+           aria-label="ConstructorStore — главная">
+            ConstructorStore
+        </a>
+
+        <!-- Переключатель мобильного меню -->
+        <input
+            type="checkbox"
+            id="mobile-menu"
+            class="site-header__menu-toggle">
+
+        <label for="mobile-menu"
+            class="site-header__menu-button">
+            <span class="site-header__menu-icon"></span>
+            <span>Меню</span>
+        </label>
+
+        <!--Навигация-->
+
+        <nav class="site-nav" aria-label="Основное меню">
+            <ul class="site-nav__list">
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="index.html">Главная</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="catalog.html" aria-current="page">Каталог</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="cart.html">Корзина</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="about.html">О магазине</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="faq.html">Вопросы и ответы</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="login.html">Вход</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="register.html">Регистрация</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="profile.html">Личный кабинет</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Содержимое -->
+
+    <main id="main-content">
+
+        <section class="catalog-intro">
+            <h1>Каталог конструкторов</h1>
+            <p>
+                Выбирайте конструкторы по тематике, возрасту
+                и количеству деталей.
+            </p>
+        </section>
+
+        <div class="catalog-layout">
+
+            <aside class="catalog-filter" aria-labelledby="filter-title">
+                <h2 id="filter-title">Фильтры</h2>
+
+                <form action="catalog.html" method="get"
+                      class="catalog-filter__form">
+
+                    <div class="catalog-filter__field">
+                        <label for="search">Поиск по названию</label>
+                        <input type="search" id="search" name="search"
+                               placeholder="Название конструктора">
+                    </div>
+
+                    <div class="catalog-filter__field">
+                        <label for="category">Категория</label>
+                        <select id="category" name="category">
+                            <option value="">Все категории</option>
+                            <option value="cars">Автомобили</option>
+                            <option value="architecture">Архитектура</option>
+                            <option value="space">Космос</option>
+                            <option value="technology">Техника</option>
+                        </select>
+                    </div>
+
+                    <div class="catalog-filter__field">
+                        <label for="max-price">Максимальная цена, ₽</label>
+                        <input type="number" id="max-price"
+                               name="max_price" min="0" max="50000"
+                               step="100" placeholder="Например, 5000">
+                    </div>
+
+                    <fieldset class="catalog-filter__group">
+                        <legend>Возраст</legend>
+
+                        <label>
+                            <input type="radio" name="age"
+                                   value="all" checked>
+                            Любой
+                        </label>
+
+                        <label>
+                            <input type="radio" name="age" value="6">
+                            6+
+                        </label>
+
+                        <label>
+                            <input type="radio" name="age" value="12">
+                            12+
+                        </label>
+
+                        <label>
+                            <input type="radio" name="age" value="16">
+                            16+
+                        </label>
+                    </fieldset>
+
+                    <label class="catalog-filter__check">
+                        <input type="checkbox" name="available" value="1">
+                        Только в наличии
+                    </label>
+
+                    <div class="catalog-filter__actions">
+                        <button type="submit">Применить</button>
+                        <button type="reset">Сбросить</button>
+                    </div>
+
+                </form>
+            </aside>
+
+            <section class="catalog-products" aria-labelledby="products-title">
+                <h2 id="products-title">Наши конструкторы</h2>
+                <p class="catalog-products__count">В каталоге: 6 наборов</p>
+
+                <!-- Демонстрация скелетона загрузки -->
+                <div class="catalog-skeleton-demo">
+                    <p class="catalog-skeleton-demo__title">
+                        Пример состояния загрузки товара
+                    </p>
+
+                    <div class="product-skeleton" aria-hidden="true">
+                        <div class="product-skeleton__image"></div>
+
+                        <div class="product-skeleton__content">
+                            <div class="product-skeleton__line product-skeleton__line--title"></div>
+                            <div class="product-skeleton__line product-skeleton__line--description"></div>
+                            <div class="product-skeleton__line product-skeleton__line--price"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Настоящие товары -->
+                <div class="catalog-products__grid">
+
+                    <article class="product-card">
+                        <div class="product-card__image">
+                            <img src="images/products/car.jpg"
+                                 alt="Конструктор спортивного автомобиля"
+                                 loading="lazy"
+                                 width="600"
+                                 height="450">
+                        </div>
+                        <div class="product-card__content">
+                            <p class="product-card__category">Автомобили</p>
+                            <h3>Спортивный автомобиль</h3>
+                            <p class="product-card__specs">850 деталей · 12+</p>
+                            <p class="product-card__stock">В наличии</p>
+                            <div class="product-card__bottom">
+                                <strong class="product-card__price">3 990 ₽</strong>
+                                <a class="product-card__button"
+                                   href="product.html">Подробнее</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__image">
+                            <img src="images/products/castle.jpg"
+                                 alt="Конструктор средневекового замка"
+                                 loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="product-card__content">
+                            <p class="product-card__category">Архитектура</p>
+                            <h3>Средневековый замок</h3>
+                            <p class="product-card__specs">1200 деталей · 12+</p>
+                            <p class="product-card__stock">В наличии</p>
+                            <div class="product-card__bottom">
+                                <strong class="product-card__price">5 490 ₽</strong>
+                                <a class="product-card__button"
+                                   href="product.html">Подробнее</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__image">
+                            <img src="images/products/space-station.jpg"
+                                 alt="Конструктор космической станции"
+                                 loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="product-card__content">
+                            <p class="product-card__category">Космос</p>
+                            <h3>Космическая станция</h3>
+                            <p class="product-card__specs">960 деталей · 12+</p>
+                            <p class="product-card__stock">В наличии</p>
+                            <div class="product-card__bottom">
+                                <strong class="product-card__price">4 790 ₽</strong>
+                                <a class="product-card__button"
+                                   href="product.html">Подробнее</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                       <div class="product-card__image">
+                            <img src="images/products/train.jpg"
+                                 alt="Конструктор городского поезда"
+                                 loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="product-card__content">
+                            <p class="product-card__category">Техника</p>
+                            <h3>Городской поезд</h3>
+                            <p class="product-card__specs">540 деталей · 6+</p>
+                            <p class="product-card__stock">В наличии</p>
+                            <div class="product-card__bottom">
+                                <strong class="product-card__price">2 990 ₽</strong>
+                                <a class="product-card__button"
+                                   href="product.html">Подробнее</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__image">
+                            <img src="images/products/skyscraper.jpg"
+                                 alt="Конструктор небоскрёба"
+                                 loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="product-card__content">
+                            <p class="product-card__category">Архитектура</p>
+                            <h3>Небоскрёб</h3>
+                            <p class="product-card__specs">1450 деталей · 16+</p>
+                            <p class="product-card__stock product-card__stock--order">
+                                Под заказ
+                            </p>
+                            <div class="product-card__bottom">
+                                <strong class="product-card__price">6 990 ₽</strong>
+                                <a class="product-card__button"
+                                   href="product.html">Подробнее</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__image">
+                            <img src="images/products/rover.jpg"
+                                 alt="Конструктор исследовательского марсохода"
+                                 loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="product-card__content">
+                            <p class="product-card__category">Космос</p>
+                            <h3>Исследовательский марсоход</h3>
+                            <p class="product-card__specs">720 деталей · 12+</p>
+                            <p class="product-card__stock">В наличии</p>
+                            <div class="product-card__bottom">
+                                <strong class="product-card__price">4 290 ₽</strong>
+                                <a class="product-card__button"
+                                   href="product.html">Подробнее</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>ConstructorStore — магазин конструкторов.</p>
+        <p>© 2026 ConstructorStore. Все права защищены.</p>
+        <p>Организация: ConstructorStore.</p>
+        <p><a href="about.html">Контактная информация</a></p>
+    </footer>
+</body>
+</html>

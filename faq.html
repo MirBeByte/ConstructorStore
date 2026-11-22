@@ -1,0 +1,248 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Часто задаваемые вопросы о магазине ConstructorStore.">
+    <title>Вопросы и ответы — ConstructorStore</title>
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Ссылка для быстрого перехода к основному содержимому -->
+
+    <a class="skip-link" href="#main-content">
+        Перейти к содержимому
+    </a>
+    
+    <!-- Шапка сайта: логотип и меню -->
+
+    <header class="site-header">
+
+        <!-- Переключатель темы -->
+        <button type="button"
+                class="theme-switch"
+                aria-label="Переключить тему"
+                title="Переключить тему">
+
+            <!-- Луна — показывается в светлой теме -->
+            <svg class="theme-switch__icon--moon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+
+                <path d="M20.9 13A9 9 0 0 1 11 3.1
+                        9 9 0 1 0 20.9 13Z"/>
+            </svg>
+
+            <!-- Солнце — показывается в тёмной теме -->
+            <svg class="theme-switch__icon--sun"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+
+                <circle cx="12" cy="12" r="4"/>
+
+                <path d="M12 2v2 M12 20v2
+                        M4.93 4.93l1.42 1.42
+                        M17.65 17.65l1.42 1.42
+                        M2 12h2 M20 12h2
+                        M4.93 19.07l1.42-1.42
+                        M17.65 6.35l1.42-1.42"/>
+            </svg>
+
+        </button>
+
+        <!-- Кнопка возврата на главную в виде названия -->
+
+        <a href="index.html" class="site-header__logo"
+           aria-label="ConstructorStore — главная">
+            ConstructorStore
+        </a>
+        
+        <!-- Переключатель мобильного меню -->
+        <input
+            type="checkbox"
+            id="mobile-menu"
+            class="site-header__menu-toggle">
+
+        <label for="mobile-menu"
+            class="site-header__menu-button">
+            <span class="site-header__menu-icon"></span>
+            <span>Меню</span>
+        </label>
+
+        <!--Навигация-->
+
+        <nav class="site-nav" aria-label="Основное меню">
+            <ul class="site-nav__list">
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="index.html">Главная</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="catalog.html">Каталог</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="cart.html">Корзина</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="about.html">О магазине</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="faq.html" aria-current="page">Вопросы и ответы</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="login.html">Вход</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="register.html">Регистрация</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="profile.html">Личный кабинет</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Содержимое -->
+
+    <main id="main-content">
+        <section class="faq-intro">
+            <h1>Часто задаваемые вопросы</h1>
+            <p>
+                Здесь собраны ответы на основные вопросы
+                о конструкторах и работе магазина.
+            </p>
+        </section>
+
+        <section class="faq-section"
+                 aria-labelledby="orders-title">
+            <h2 id="orders-title">Оформление заказов</h2>
+
+            <details>
+                <summary>Как оформить заказ?</summary>
+                <p>
+                    Откройте <a href="catalog.html">каталог</a>,
+                    выберите конструктор и перейдите
+                    на страницу товара.
+                </p>
+                <p>
+                    Заполните форму заказа, указав контактные
+                    данные и предпочтительный способ доставки.
+                </p>
+            </details>
+
+            <details>
+                <summary>Нужна ли регистрация для покупки?</summary>
+                <p>
+                    Демонстрационная форма заказа доступна
+                    без регистрации. Личный кабинет предусмотрен
+                    для просмотра данных пользователя и заказов.
+                </p>
+            </details>
+
+            <details>
+                <summary>Можно ли заказать несколько наборов?</summary>
+                <p>
+                    На странице спортивного автомобиля можно указать
+                    количество от 1 до 10 наборов.
+                </p>
+                <p>
+                    Также на сайте есть демонстрационная
+                    <a href="cart.html">корзина</a>.
+                </p>
+            </details>
+        </section>
+
+        <section class="faq-section"
+                 aria-labelledby="delivery-title">
+            <h2 id="delivery-title">Доставка и оплата</h2>
+
+            <details>
+                <summary>Какие способы доставки доступны?</summary>
+                <p>
+                    В форме заказа представлены курьерская доставка,
+                    самовывоз и отправка Почтой России.
+                </p>
+            </details>
+
+            <details>
+                <summary>Какие способы оплаты предусмотрены?</summary>
+                <p>
+                    Оплата банковской картой или наличными
+                    при получении заказа.
+                </p>
+            </details>
+
+            <details>
+                <summary>Как рассчитывается стоимость доставки?</summary>
+                <p>
+                    Автоматический расчёт стоимости доставки
+                    в учебной версии магазина пока не реализован.
+                </p>
+            </details>
+        </section>
+
+        <section class="faq-section"
+                 aria-labelledby="products-title">
+            <h2 id="products-title">Выбор конструкторов</h2>
+
+            <details>
+                <summary>Как выбрать конструктор по возрасту?</summary>
+                <p>
+                    В каталоге представлены возрастные рекомендации:
+                    6+, 12+ и 16+.
+                </p>
+                <p>
+                    При выборе учитывайте возраст,
+                    сложность сборки и интересы покупателя.
+                </p>
+            </details>
+
+            <details>
+                <summary>Что означает количество деталей?</summary>
+                <p>
+                    Это число элементов в наборе. Обычно более крупные
+                    модели содержат больше деталей, но сложность
+                    зависит также от конструкции.
+                </p>
+            </details>
+
+            <details>
+                <summary>Что означает статус «Под заказ»?</summary>
+                <p>
+                    Такой набор сейчас не обозначен как имеющийся
+                    в наличии. Возможность предварительного заказа
+                    пока не реализована.
+                </p>
+            </details>
+        </section>
+
+        <aside class="faq-help">
+            <h2>Не нашли ответ?</h2>
+            <p>
+                Ознакомьтесь с информацией
+                <a href="about.html">о магазине</a>
+                или вернитесь в каталог.
+            </p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>ConstructorStore — магазин конструкторов.</p>
+        <p>© 2026 ConstructorStore. Все права защищены.</p>
+        <p>Организация: ConstructorStore.</p>
+        <p><a href="about.html">Контактная информация</a></p>
+    </footer>
+</body>
+</html>

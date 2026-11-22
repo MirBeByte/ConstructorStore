@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Вход в личный кабинет ConstructorStore.">
+    <title>Вход — ConstructorStore</title>
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Ссылка для быстрого перехода к основному содержимому -->
+
+    <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+    
+    <!-- Шапка сайта: логотип и меню -->
+
+    <header class="site-header">
+
+        <!-- Переключатель темы -->
+        <button type="button"
+                class="theme-switch"
+                aria-label="Переключить тему"
+                title="Переключить тему">
+
+            <!-- Луна — показывается в светлой теме -->
+            <svg class="theme-switch__icon--moon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+
+                <path d="M20.9 13A9 9 0 0 1 11 3.1
+                        9 9 0 1 0 20.9 13Z"/>
+            </svg>
+
+            <!-- Солнце — показывается в тёмной теме -->
+            <svg class="theme-switch__icon--sun"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+
+                <circle cx="12" cy="12" r="4"/>
+
+                <path d="M12 2v2 M12 20v2
+                        M4.93 4.93l1.42 1.42
+                        M17.65 17.65l1.42 1.42
+                        M2 12h2 M20 12h2
+                        M4.93 19.07l1.42-1.42
+                        M17.65 6.35l1.42-1.42"/>
+            </svg>
+
+        </button>
+
+        <!-- Кнопка возврата на главную в виде названия -->
+
+        <a href="index.html" class="site-header__logo"
+           aria-label="ConstructorStore — главная">
+            ConstructorStore
+        </a>
+        
+        <!-- Переключатель мобильного меню -->
+        <input
+            type="checkbox"
+            id="mobile-menu"
+            class="site-header__menu-toggle">
+
+        <label for="mobile-menu"
+            class="site-header__menu-button">
+            <span class="site-header__menu-icon"></span>
+            <span>Меню</span>
+        </label>
+
+        <!--Навигация-->
+
+        <nav class="site-nav" aria-label="Основное меню">
+            <ul class="site-nav__list">
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="index.html">Главная</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="catalog.html">Каталог</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="cart.html">Корзина</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="about.html">О магазине</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="faq.html">Вопросы и ответы</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="login.html" aria-current="page">Вход</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="register.html">Регистрация</a>
+                </li>
+                <li class="site-nav__item">
+                    <a class="site-nav__link" href="profile.html">Личный кабинет</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Содержимое -->
+
+    <main id="main-content" class="auth-page">
+        <section class="auth-panel" aria-labelledby="login-title">
+            <h1 id="login-title">Вход в аккаунт</h1>
+            <p class="auth-panel__description">
+                Введите данные своей учётной записи ConstructorStore.
+            </p>
+
+            <form class="auth-form" action="#" method="post">
+                <div class="auth-form__field">
+                    <label for="email">Электронная почта</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="example@mail.ru"
+                           autocomplete="email" required>
+                </div>
+
+                <div class="auth-form__field">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password"
+                           minlength="8" autocomplete="current-password"
+                           required>
+                </div>
+
+                <label class="auth-form__checkbox">
+                    <input type="checkbox" name="remember" value="yes">
+                    Запомнить меня
+                </label>
+
+                <button class="auth-form__submit" type="submit">
+                    Войти
+                </button>
+            </form>
+
+            <p class="auth-panel__footer">
+                Нет аккаунта?
+                <a href="register.html">Зарегистрироваться</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>ConstructorStore — магазин конструкторов.</p>
+        <p>© 2026 ConstructorStore. Все права защищены.</p>
+        <p>Организация: ConstructorStore.</p>
+        <p><a href="about.html">Контактная информация</a></p>
+    </footer>
+</body>
+</html>
