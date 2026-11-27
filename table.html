@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Таблица товаров — ConstructorStore</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ссылка для быстрого перехода к основному содержимому -->
+
+    <a class="skip-link" href="#main-content">
+        Перейти к содержимому
+    </a>
+
+    <!-- Шапка сайта: переключатель темы, логотип и меню -->
+
+<header class="site-header">
+
+    <!-- Переключатель темы -->
+    <button type="button"
+            class="theme-switch"
+            aria-label="Переключить тему"
+            title="Переключить тему">
+
+        <!-- Луна — показывается в светлой теме -->
+        <svg class="theme-switch__icon--moon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+
+            <path d="M20.9 13A9 9 0 0 1 11 3.1
+                    9 9 0 1 0 20.9 13Z"/>
+        </svg>
+
+        <!-- Солнце — показывается в тёмной теме -->
+        <svg class="theme-switch__icon--sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+
+            <circle cx="12" cy="12" r="4"/>
+
+            <path d="M12 2v2 M12 20v2
+                    M4.93 4.93l1.42 1.42
+                    M17.65 17.65l1.42 1.42
+                    M2 12h2 M20 12h2
+                    M4.93 19.07l1.42-1.42
+                    M17.65 6.35l1.42-1.42"/>
+        </svg>
+
+    </button>
+
+<!-- Кнопка возврата на главную в виде названия -->
+
+    <a href="index.html"
+        class="site-header__logo"
+        aria-label="ConstructorStore — главная">
+        ConstructorStore
+    </a>
+
+    <!-- Переключатель мобильного меню -->
+    <input
+        type="checkbox"
+        id="mobile-menu"
+        class="site-header__menu-toggle">
+
+    <label for="mobile-menu"
+        class="site-header__menu-button">
+        <span class="site-header__menu-icon"></span>
+        <span>Меню</span>
+    </label>
+
+    <!--Навигация-->
+
+    <nav class="site-nav" aria-label="Основное меню">
+        <ul class="site-nav__list">
+            <li class="site-nav__item">
+                <a class="site-nav__link" href="index.html">Главная</a>
+            </li>
+            <li class="site-nav__item">
+                <a class="site-nav__link" href="catalog.html">Каталог</a>
+            </li>
+            <li class="site-nav__item">
+                <a class="site-nav__link" href="cart.html">Корзина</a>
+            </li>
+            <li class="site-nav__item">
+                <a class="site-nav__link" href="about.html">О магазине</a>
+            </li>
+            <li class="site-nav__item">
+                <a class="site-nav__link" href="faq.html">Вопросы и ответы</a>
+            </li>
+            <li class="site-nav__item">
+                <a class="site-nav__link" href="login.html">Вход</a>
+            </li>
+            <li class="site-nav__item">
+                <a class="site-nav__link" href="register.html">Регистрация</a>
+            </li>
+            <li class="site-nav__item">
+                <a class="site-nav__link" href="profile.html">Личный кабинет</a>
+            </li>
+            <li class="site-nav__item">
+                <a class="site-nav__link" href="table.html" aria-current="page">Таблица товаров</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main class="table-page">
+    
+    <h1 id="animated-title">
+        Таблица товаров ConstructorStore
+    </h1>
+
+    <div class="animation-controls">
+        <button type="button" id="animation-play">
+            Play
+        </button>
+
+        <button type="button" id="animation-pause">
+            Pause
+        </button>
+
+        <button type="button" id="animation-reverse">
+            Reverse
+        </button>
+    </div>
+
+    <p>
+        Каталог наборов конструкторов с возможностью
+        поиска и сортировки.
+    </p>
+
+    <div class="table-controls">
+        <label for="table-search">
+            Поиск товара:
+        </label>
+
+        <input
+            type="search"
+            id="table-search"
+            placeholder="Введите название или производителя"
+        >
+    </div>
+
+    <div class="table-wrapper">
+        <table id="products-table">
+            <thead>
+                <tr>
+                    <th scope="col" data-sort="text">
+                        Название
+                    </th>
+
+                    <th scope="col" data-sort="text">
+                        Производитель
+                    </th>
+
+                    <th scope="col" data-sort="number">
+                        Детали
+                    </th>
+
+                    <th scope="col" data-sort="number">
+                        Цена, ₽
+                    </th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Гоночный автомобиль</td>
+                    <td>LEGO</td>
+                    <td>280</td>
+                    <td>3490</td>
+                </tr>
+
+                <tr>
+                    <td>Средневековый замок</td>
+                    <td>LEGO</td>
+                    <td>1426</td>
+                    <td>12990</td>
+                </tr>
+
+                <tr>
+                    <td>Космический корабль</td>
+                    <td>CaDA</td>
+                    <td>865</td>
+                    <td>5990</td>
+                </tr>
+
+                <tr>
+                    <td>Спортивный мотоцикл</td>
+                    <td>CaDA</td>
+                    <td>432</td>
+                    <td>2890</td>
+                </tr>
+
+                <tr>
+                    <td>Городской автобус</td>
+                    <td>Sluban</td>
+                    <td>356</td>
+                    <td>1990</td>
+                </tr>
+
+                <tr>
+                    <td>Военный вертолёт</td>
+                    <td>Sluban</td>
+                    <td>518</td>
+                    <td>3290</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p id="table-empty" hidden>
+        По вашему запросу товары не найдены.
+    </p>
+</main>
+
+<script src="theme.js" defer></script>
+<script src="table.js" defer></script>
+<script src="preloader.js" defer></script>
+</body>
+</html>
